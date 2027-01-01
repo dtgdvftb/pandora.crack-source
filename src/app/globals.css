@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+  background: radial-gradient(ellipse at top, #23301f, #0b0d0c 60%) fixed;
+  color: #eadfc4;
+  min-height: 100vh;
+}
+
+@layer components {
+  .card { @apply min-w-0 rounded-2xl border border-amber-300/15 bg-black/40 p-3; }
+  .btn { @apply min-h-10 cursor-pointer rounded-full border border-amber-300/25 bg-amber-300/10 px-3 py-1.5 text-sm font-semibold transition active:scale-95 disabled:cursor-default disabled:opacity-40; }
+  .btn-gold { @apply border-transparent bg-linear-to-br from-amber-300 to-yellow-600 text-stone-900; }
+  .input { @apply min-w-0 rounded-xl border border-stone-600 bg-stone-950 px-3 py-2 text-base outline-none focus:border-amber-400; }
+  .sub { @apply text-xs leading-5 text-stone-400; }
+}
